@@ -618,10 +618,10 @@ export default function NewInvoicePage() {
                       {formValues.invoiceNumber || "INV-001"}
                     </p>
                     <p className="text-xs text-gray-500 mt-1">
-                      Issue: {formValues.issueDate || "—"}
+                      Issue: {formValues.issueDate || "Not set"}
                     </p>
                     <p className="text-xs text-gray-500">
-                      Due: {formValues.dueDate || "—"}
+                      Due: {formValues.dueDate || "Not set"}
                     </p>
                   </div>
                 </div>
@@ -663,7 +663,7 @@ export default function NewInvoicePage() {
                   <tbody>
                     {formValues.lineItems?.map((item, index) => (
                       <tr key={index} className="border-b border-gray-100">
-                        <td className="py-2">{item.description || "—"}</td>
+                        <td className="py-2">{item.description || "No description"}</td>
                         <td className="py-2 text-center">
                           {Number(item.quantity)}
                         </td>

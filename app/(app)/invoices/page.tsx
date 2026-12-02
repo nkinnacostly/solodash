@@ -234,13 +234,13 @@ export default function InvoicesPage() {
         <div className="bg-[#141419] border border-[#26262e] rounded-xl p-4">
           <p className="text-sm text-[#a1a1aa] mb-1">Total Paid</p>
           <p className="text-2xl font-bold text-[#3b82f6]">
-            {stats.totalPaid > 0 ? `$${stats.totalPaid.toLocaleString()}` : "—"}
+            {stats.totalPaid > 0 ? `$${stats.totalPaid.toLocaleString()}` : "None"}
           </p>
         </div>
         <div className="bg-[#141419] border border-[#26262e] rounded-xl p-4">
           <p className="text-sm text-[#a1a1aa] mb-1">Outstanding</p>
           <p className="text-2xl font-bold text-white">
-            {stats.outstanding > 0 ? stats.outstanding : "—"}
+            {stats.outstanding > 0 ? stats.outstanding : "None"}
           </p>
         </div>
       </div>
@@ -374,7 +374,7 @@ export default function InvoicesPage() {
                       </Link>
                     </td>
                     <td className="py-4 px-6 text-white">
-                      {invoice.clients?.name || "—"}
+                      {invoice.clients?.name || "No client"}
                     </td>
                     <td className="py-4 px-6 text-right text-white font-medium">
                       {getCurrencySymbol(invoice.currency)}

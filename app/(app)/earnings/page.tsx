@@ -570,7 +570,7 @@ export default function EarningsPage() {
                     {entry.description}
                   </td>
                   <td className="py-3 text-sm text-[#a1a1aa]">
-                    {entry.client_name || "—"}
+                    {entry.client_name || "No client"}
                   </td>
                   <td className="py-3 text-sm text-white font-medium">
                     {getCurrencySymbol(entry.currency)}

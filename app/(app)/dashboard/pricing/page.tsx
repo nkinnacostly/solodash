@@ -192,7 +192,7 @@ export default function DashboardPricingPage() {
                 {[
                   "Unlimited invoices",
                   "Unlimited contracts",
-                  "0% platform fee — keep 100%",
+                  "0% platform fee (keep 100%)",
                   "Custom branding",
                   "Priority support",
                   "Tax export (PDF + CSV)",

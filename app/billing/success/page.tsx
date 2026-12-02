@@ -101,10 +101,10 @@ function BillingSuccessContent() {
           <p className="text-[#a1a1aa]">Your account has been upgraded.</p>
         </div>
 
-        {/* Features Unlocked */}
+        {/* Pro features */}
         <div className="bg-[#0a0a0b] border border-[#3b82f6]/30 rounded-lg p-4 mb-6">
           <h2 className="text-sm font-semibold text-white mb-3">
-            Pro Features Unlocked:
+            Your Pro features:
           </h2>
           <ul className="space-y-2">
             <li className="flex items-center gap-2 text-sm text-[#a1a1aa]">
@@ -117,7 +117,7 @@ function BillingSuccessContent() {
             </li>
             <li className="flex items-center gap-2 text-sm text-[#a1a1aa]">
               <CheckCircle size={14} className="text-[#3b82f6]" />
-              0% platform fee — keep 100%
+              0% platform fee (keep 100%)
             </li>
             <li className="flex items-center gap-2 text-sm text-[#a1a1aa]">
               <CheckCircle size={14} className="text-[#3b82f6]" />

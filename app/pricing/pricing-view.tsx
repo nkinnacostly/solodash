@@ -216,7 +216,7 @@ export default function PricingView() {
                 <FeatureItem text="Unlimited invoices" />
                 <FeatureItem text="Unlimited contracts" />
                 <FeatureItem text="Earnings tracking" />
-                <FeatureItem text="Flutterwave payments (0% fee — you keep 100%)" />
+                <FeatureItem text="Flutterwave payments (0% fee, you keep 100%)" />
                 <FeatureItem text="PDF exports" />
                 <FeatureItem text="Custom branding" />
                 <FeatureItem text="Priority support" />
