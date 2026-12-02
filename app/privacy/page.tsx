@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Paidly collects, uses, and protects your data — invoices, contracts, client information, and payment details — for African freelancers using getpaidly.co.",
+    "How Paidly collects, uses, and protects your data (invoices, contracts, client information, and payment details) for African freelancers using getpaidly.co.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -212,16 +212,16 @@ export default function PrivacyPolicy() {
               </p>
               <ul className="list-disc pl-6 text-[#a1a1aa] space-y-2">
                 <li>
-                  <strong>Supabase</strong> — Database and authentication
+                  <strong>Supabase</strong>: Database and authentication
                 </li>
                 <li>
-                  <strong>Flutterwave</strong> — Payment processing
+                  <strong>Flutterwave</strong>: Payment processing
                 </li>
                 <li>
-                  <strong>Resend</strong> — Email delivery
+                  <strong>Resend</strong>: Email delivery
                 </li>
                 <li>
-                  <strong>Paystack</strong> — Alternative payment processing
+                  <strong>Paystack</strong>: Alternative payment processing
                   (optional)
                 </li>
               </ul>

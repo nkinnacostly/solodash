@@ -817,7 +817,7 @@ export default function SettingsPage() {
                 </h2>
                 <p className="text-sm text-[#a1a1aa]">
                   Connect your bank account so clients can pay you directly.
-                  Money goes straight to your account — Paidly never holds your
+                  Money goes straight to your account. Paidly never holds your
                   funds.
                 </p>
               </div>
@@ -982,7 +982,7 @@ export default function SettingsPage() {
                   }`}
                 >
                   {profile.plan === "pro"
-                    ? "0% fee — you keep 100% of every payment"
+                    ? "0% fee. You keep 100% of every payment"
                     : "5% platform fee per transaction"}
                 </p>
               </div>

@@ -348,7 +348,7 @@ function SignContractContent() {
       document.title = originalTitle;
       window.removeEventListener("afterprint", restore);
     };
-    document.title = `${contract.title || "Contract"} — Paidly`;
+    document.title = `${contract.title || "Contract"} (Paidly)`;
     window.addEventListener("afterprint", restore);
     window.print();
   };

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Paidly — Invoices, contracts & earnings for African freelancers";
+  "Paidly: Invoices, contracts & earnings for African freelancers";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

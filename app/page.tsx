@@ -4,9 +4,9 @@ import LandingView from "./landing-view";
 const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://getpaidly.co";
 
 const TITLE =
-  "Paidly — Invoices, Contracts & Earnings for African Freelancers";
+  "Paidly | Invoices, Contracts & Earnings for African Freelancers";
 const DESCRIPTION =
-  "Stop chasing payments. Paidly gives African freelancers professional invoices with a Pay Now button, e-signature contracts, automatic earnings tracking, and one-click tax export. Free to start — built for Nigeria, Ghana, Kenya & South Africa.";
+  "Stop chasing payments. Paidly gives African freelancers professional invoices with a Pay Now button, e-signature contracts, automatic earnings tracking, and one-click tax export. Free to start. Built for Nigeria, Ghana, Kenya & South Africa.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -64,7 +64,7 @@ function SoftwareAppJsonLd() {
         name: "Pro (annual)",
         price: "130000",
         priceCurrency: "NGN",
-        description: "Everything in Pro, billed yearly — save 30%.",
+        description: "Everything in Pro, billed yearly. Save 30%.",
       },
     ],
     featureList: [

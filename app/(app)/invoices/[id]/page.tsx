@@ -175,7 +175,7 @@ export default function InvoiceDetailPage() {
 
       toast.success(
         "Sending invoice...",
-        "You can navigate away — we'll update status when complete",
+        "You can navigate away. We'll update the status when it's complete.",
       );
 
       const interval = setInterval(async () => {
@@ -494,7 +494,7 @@ export default function InvoiceDetailPage() {
                 Bill To:
               </p>
               <p className="text-lg font-bold">
-                {invoice.clients?.name || "—"}
+                {invoice.clients?.name || "No client"}
               </p>
               {invoice.clients?.email && (
                 <p className="text-gray-600">{invoice.clients.email}</p>
@@ -631,7 +631,7 @@ export default function InvoiceDetailPage() {
                 <div>
                   <p className="text-sm text-[#a1a1aa] mb-1">Client</p>
                   <p className="text-white font-medium">
-                    {invoice.clients?.name || "—"}
+                    {invoice.clients?.name || "No client"}
                   </p>
                   {invoice.clients?.email && (
                     <p className="text-sm text-[#a1a1aa]">

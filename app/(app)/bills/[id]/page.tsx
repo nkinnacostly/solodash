@@ -214,7 +214,7 @@ export default function BillDetailPage() {
           <div>
             <p className="text-xs uppercase text-[#a1a1aa] mb-1">Bill from</p>
             <p className="text-white font-semibold">
-              {bill.vendors?.name || "—"}
+              {bill.vendors?.name || "No vendor"}
             </p>
             {bill.vendors?.email && (
               <p className="text-sm text-[#a1a1aa]">{bill.vendors.email}</p>

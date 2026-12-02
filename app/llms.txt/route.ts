@@ -6,7 +6,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://getpaidly.co";
 export function GET() {
   const body = `# Paidly
 
-> Paidly (getpaidly.co) is the admin tool for African freelancers: professional invoices with a Pay Now button, e-signature contracts, automatic earnings tracking, and one-click tax export — in one clean tool.
+> Paidly (getpaidly.co) is the admin tool for African freelancers: professional invoices with a Pay Now button, e-signature contracts, automatic earnings tracking, and one-click tax export, all in one clean tool.
 
 Paidly replaces the WhatsApp invoices, Google Docs contracts, and spreadsheets freelancers use today. It is built specifically for freelancers in Nigeria, Ghana, Kenya, and South Africa, with payments powered by Flutterwave and Paystack and support for USD, GBP, EUR, NGN, GHS, KES, and ZAR.
 
@@ -20,12 +20,12 @@ Paidly replaces the WhatsApp invoices, Google Docs contracts, and spreadsheets f
 
 ## Who it is for
 
-Freelancers across Africa — designers, developers, writers, consultants, and any independent professional who invoices clients and wants to get paid faster. Also business owners who hire contractors (vendors, bills, expenses, client-side contracts).
+Freelancers across Africa: designers, developers, writers, consultants, and any independent professional who invoices clients and wants to get paid faster. Also business owners who hire contractors (vendors, bills, expenses, client-side contracts).
 
 ## Pricing
 
-- **Free**: ₦0 forever — 3 invoices/month, 1 contract/month, earnings tracking, PDF exports, 5% platform fee on payments.
-- **Pro**: ₦15,000/month or ₦130,000/year (~$9/mo) — unlimited invoices and contracts, 0% platform fee, custom branding, tax export, priority support.
+- **Free**: ₦0 forever. 3 invoices/month, 1 contract/month, earnings tracking, PDF exports, 5% platform fee on payments.
+- **Pro**: ₦15,000/month or ₦130,000/year (~$9/mo). Unlimited invoices and contracts, 0% platform fee, custom branding, tax export, priority support.
 
 ## Key facts
 

@@ -301,7 +301,7 @@ const NAV_LINKS = [
 const LIGHT_FEATURES = [
   {
     icon: FileText,
-    text: "Send professional invoices with a Pay Now button — in about 60 seconds.",
+    text: "Send professional invoices with a Pay Now button in about 60 seconds.",
   },
   {
     icon: PenLine,
@@ -509,7 +509,7 @@ export default function LandingView() {
 
               <p className="mt-10 max-w-sm text-[13px] leading-relaxed text-lp-gray-dark">
                 We understand your freelance journey is unique. Paidly handles
-                your invoices, contracts, and earnings — so you can focus on
+                your invoices, contracts, and earnings, so you can focus on
                 the work and get paid faster.
               </p>
 
@@ -713,9 +713,8 @@ export default function LandingView() {
               <span className="text-lp-accent">new light</span>
             </h2>
             <p className="mt-5 max-w-md text-[15px] leading-relaxed text-lp-gray">
-              Every invoice, contract, and payment in one clean tool —
-              accessible anywhere, on any device, built for African
-              freelancers.
+              Every invoice, contract, and payment in one clean tool. Use it
+              anywhere, on any device. Built for African freelancers.
             </p>
 
             <div className="mt-10 grid gap-x-8 gap-y-8 sm:grid-cols-2">
@@ -783,8 +782,8 @@ export default function LandingView() {
                   </span>
                 </div>
                 <p className="mt-4 max-w-sm text-[13px] leading-relaxed text-lp-gray-dark">
-                  Professional invoices and contracts. Send in seconds —
-                  clarity and convenience to manage your money.
+                  Professional invoices and contracts. Send them in seconds and
+                  track who has paid.
                 </p>
               </Reveal>
 
@@ -921,7 +920,7 @@ export default function LandingView() {
           <Reveal>
             <p className="max-w-md text-[15px] leading-relaxed text-lp-gray">
               We know every freelance journey is different. Paidly gives you
-              the tools to invoice, get signed, and get paid — so you can
+              the tools to invoice, get signed, and get paid, so you can
               focus on the work you love, not the admin behind it.
             </p>
             <Link
@@ -1145,7 +1144,7 @@ export default function LandingView() {
               <div>
                 <Logo />
                 <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-lp-gray-dark">
-                  Invoices, contracts, earnings, and tax export — the admin
+                  Invoices, contracts, earnings, and tax export: the admin
                   side of freelancing, handled. Built for Africa.
                 </p>
                 <p className="mt-8 text-[11px] text-white/35">© 2026 Paidly</p>
@@ -1214,7 +1213,7 @@ export default function LandingView() {
               <div>
                 <p className="text-sm font-bold text-white">Get It Free</p>
                 <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-lp-gray-dark">
-                  Paidly is free to start — 3 invoices and 1 contract every
+                  Paidly is free to start: 3 invoices and 1 contract every
                   month, forever. Upgrade only when you outgrow it.
                 </p>
                 <div className="mt-5 flex items-center gap-2.5">

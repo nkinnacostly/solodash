@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
 
 const DESCRIPTION =
-  "Invoices, contracts, earnings and tax export — the admin side of freelancing, handled. Built for African freelancers.";
+  "Invoices, contracts, earnings and tax export: the admin side of freelancing, handled. Built for African freelancers.";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Paidly — Invoices, Contracts & Earnings for African Freelancers",
+    name: "Paidly | Invoices, Contracts & Earnings for African Freelancers",
     short_name: "Paidly",
     description: DESCRIPTION,
     start_url: "/",

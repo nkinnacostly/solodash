@@ -136,7 +136,7 @@ export default function ContractDetailPage() {
       document.title = originalTitle;
       window.removeEventListener("afterprint", restore);
     };
-    document.title = `${contract?.title || "Contract"} — Paidly`;
+    document.title = `${contract?.title || "Contract"} (Paidly)`;
     window.addEventListener("afterprint", restore);
     window.print();
   };
@@ -157,7 +157,7 @@ export default function ContractDetailPage() {
 
       toast.success(
         "Sending contract...",
-        "You can navigate away — we'll update status when complete",
+        "You can navigate away. We'll update the status when it's complete.",
       );
 
       const interval = setInterval(async () => {

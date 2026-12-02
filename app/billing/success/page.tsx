@@ -117,7 +117,7 @@ function BillingSuccessContent() {
             </li>
             <li className="flex items-center gap-2 text-sm text-[#a1a1aa]">
               <CheckCircle size={14} className="text-[#3b82f6]" />
-              0% platform fee — keep 100%
+              0% platform fee (keep 100%)
             </li>
             <li className="flex items-center gap-2 text-sm text-[#a1a1aa]">
               <CheckCircle size={14} className="text-[#3b82f6]" />

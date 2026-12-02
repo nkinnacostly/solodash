@@ -18,7 +18,7 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_APP_URL ?? "https://getpaidly.co";
 
 const SITE_TITLE =
-  "Paidly — Invoices, Contracts & Earnings for African Freelancers";
+  "Paidly | Invoices, Contracts & Earnings for African Freelancers";
 const SITE_DESCRIPTION =
   "Paidly is the admin tool built for African freelancers. Send professional invoices with a Pay Now button, get contracts signed with e-signatures, track earnings automatically, and export taxes in one click. Built for Nigeria, Ghana, Kenya & South Africa.";
 

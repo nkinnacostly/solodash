@@ -225,7 +225,7 @@ export default function BillsPage() {
                       )}
                     </td>
                     <td className="px-6 py-4 text-sm text-white">
-                      {bill.vendors?.name || "—"}
+                      {bill.vendors?.name || "No vendor"}
                     </td>
                     <td className="px-6 py-4">
                       <span
@@ -244,7 +244,7 @@ export default function BillsPage() {
                     <td className="px-6 py-4 text-sm text-[#a1a1aa]">
                       {bill.due_date
                         ? new Date(bill.due_date).toLocaleDateString()
-                        : "—"}
+                        : "None"}
                     </td>
                     <td className="px-6 py-4">
                       <div className="flex items-center justify-end gap-1">
@@ -312,7 +312,7 @@ export default function BillsPage() {
                     {bill.status}
                   </span>
                 </div>
-                <p className="text-white mb-2">{bill.vendors?.name || "—"}</p>
+                <p className="text-white mb-2">{bill.vendors?.name || "No vendor"}</p>
                 <div className="flex justify-between items-center">
                   <span className="text-white font-medium">
                     {getCurrencySymbol(bill.currency)}
